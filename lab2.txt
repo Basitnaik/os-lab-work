@@ -1,0 +1,52 @@
+CHMOD COMMANDS
+
+chmod +x filename
+Adds execute permission.
+
+chmod -x filename
+Removes execute permission.
+
+chmod +w filename
+Adds write permission.
+
+chmod -w filename
+Removes write permission.
+
+chmod +r filename
+Adds read permission.
+
+chmod -r filename
+Removes read permission.
+
+chmod 777 filename
+rwxrwxrwx
+Owner, group, and others have full permissions.
+
+chmod 755 filename
+rwxr-xr-x
+Owner has full permissions.
+Group and others can read and execute.
+
+chmod 700 filename
+rwx------
+Only owner has full permissions.
+
+chmod 644 filename
+rw-r--r--
+Owner can read and write.
+Group and others can only read.
+
+chmod 600 filename
+rw-------
+Only owner can read and write.
+
+chmod 444 filename
+r--r--r--
+Everyone can read only.
+
+chmod 000 filename
+---------
+No permissions for anyone.
+
+Check permissions:
+ls -l filename

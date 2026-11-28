@@ -1,0 +1,17 @@
+this is first lab where we get some commands like
+mkdir - helps to create directories/folders
+cd - helps to move into a folder, e.g. cd hello
+cd .. - helps to go back one directory
+cd ~ - helps to move to the home directory
+pwd - shows the current directory
+ls - shows files and folders in the current directory
+man ls - shows the manual page for ls
+echo - helps to write text into a file, e.g. echo 'hello' > file.txt
+touch - helps to create a file, e.g. touch file.txt
+cat - shows the contents of a file
+rm - removes a file, e.g. rm file.txt
+rmdir - removes an empty directory
+ls -l - lists files and directories in long format
+ls -a - shows hidden files
+ls -la - long format plus hidden files
+clear - clears the terminal screen
