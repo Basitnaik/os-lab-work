@@ -23,7 +23,21 @@ ps -p 1234
  # -M - sort by memory usage.
  # -K- request termination of a proceese by PID
  # -q _ quit loop.
- 
+  #c) kill : sends a sigle to terminate a runnig process
+  
+  #first , start a long- running process :
+  sleep 300 &  #means : sleep -run a command that pauses exection, 300 - keep runnuf for 300 sec (5min), & - run the cmd in the background.)
+
+  # jobs -l: Displays background jobs along with their process IDs.
+jobs -l
+ps -ef | grep '[s]leep 300'  # ps -ef | grep '[s]leep 300': Finds the PID of the sleep 300 process.
+ kill PID # kill PID: Sends SIGTERM to request graceful termination of a process.
+
+ ps -p PID # verift that it has terminated 
+
+ kill -9 PID # to force termination when necessary
+
+
 
 
 
